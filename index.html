@@ -134,10 +134,11 @@ h1,h2,h3{font-weight:800;letter-spacing:-.012em;line-height:.94;text-wrap:balanc
  .nav{font-size:15px}.nav>span{display:none}.nav nav{width:100%;justify-content:space-between}
  .mast{margin-top:.16em}
  .front{display:flex;flex-direction:column;align-items:stretch;min-height:0}
- .art{position:relative;order:-1;right:auto;bottom:auto;height:auto;left:auto;width:118vw;margin:-3.5vw calc(-19vw - var(--pad)) 0 calc(1vw - var(--pad))}
- .lead{width:auto;background:var(--pink);padding:18px 0 26px;margin:0 calc(var(--pad)*-1);padding-inline:var(--pad);border-top:var(--rule)}
+ #cover{min-height:0;padding-bottom:0}
+ .art,.wire{display:none}
+ .lead{width:auto;padding:34px 0 40px}
+ .lead p{font-size:clamp(20px,2.8vw,25px);margin:22px 0 24px}
  .lead h1 span{font-size:18vw}.lead h1 .amp{font-size:26.6vw}
- .wire .tag{font-size:20px;padding-right:16px}.lines a{padding:15px 20px 16px;gap:10px}.lines b{font-size:21px}.lines span{font-size:17px}
  .cols{columns:1}
  .cols li{font-size:1.2em}
  .why,.how{grid-template-columns:minmax(0,1fr)}.why{gap:24px}.field{height:200px}
@@ -158,11 +159,6 @@ h1,h2,h3{font-weight:800;letter-spacing:-.012em;line-height:.94;text-wrap:balanc
  .who p a[href*="x.com"]{display:inline-block;margin-top:10px;position:relative}
  .who p a[href*="x.com"]::before{content:"";position:absolute;inset:-10px -18px}
  .foot a{padding:12px 0;margin:-12px 0}
-}
-@media (max-width:600px) and (max-height:760px){
- .art{width:97vw;margin:-3vw calc(-3vw - var(--pad)) 0 calc(6vw - var(--pad))}
- .lead{padding:12px 0 16px;padding-inline:var(--pad)}.lead h1 span{font-size:17vw}.lead h1 .amp{font-size:25.1vw}
- .lead p{margin:10px 0 12px;font-size:17px}.go{padding:10px 18px}
 }
 @media (max-width:350px){.nav{font-size:13px}}
 @media print{.sheet{position:static}}
