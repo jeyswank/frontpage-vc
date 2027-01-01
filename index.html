@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="fonts/PPNeueMontreal-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/PPNeueMontreal-Semibold.woff2" as="font" type="font/woff2" crossorigin>
   <title>Front Page Ventures</title>
   <link rel="icon" href="branch-f-09.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="branch-f-09.png" sizes="192x192">
@@ -10,12 +12,14 @@
   <style>
     @font-face {
       font-family: "PP Neue Montreal";
-      src: local("PPNeueMontreal-Regular"), local("PP Neue Montreal Regular");
+      font-display: swap;
+      src: url("fonts/PPNeueMontreal-Regular.woff2") format("woff2");
       font-weight: 400;
     }
     @font-face {
       font-family: "PP Neue Montreal";
-      src: local("PPNeueMontreal-Semibold"), local("PP Neue Montreal Semibold");
+      font-display: swap;
+      src: url("fonts/PPNeueMontreal-Semibold.woff2") format("woff2");
       font-weight: 600;
     }
     * { box-sizing: border-box; }
